@@ -15,12 +15,15 @@
             <nav class="navbar md:navbar-expand bg-light" aria-label="Main/Home page navigation">
                 <div class="container">
                     <a class="navbar-brand" href="index.html">Cattoro Catalogue</a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#menu" aria-controls="menu" aria-label="Open menu">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navmenu" aria-controls="navmenu" aria-label="Open menu">
                         <span class="navbar-toggler-icon"></span>
                     </button>
 
-                    <dialog class="drawer drawer-end" id="menu" aria-label="Menu">
-                        <div class="drawer-header"><button type="button" class="btn-outline theme-secondary" data-bs-dismiss="drawer">X</button></div>
+                    <dialog class="drawer drawer-end" id="navmenu" aria-label="Menu">
+                        <div class="drawer-header d-flex justify-content-between align-items-center">
+                            <h5 id="navbarNavLabel">Cattoro Catalogue</h5>
+                            <button type="button" class="btn-outline theme-secondary" data-bs-dismiss="drawer">X</button>
+                        </div>
                             <div class="drawer-body">
                                 <ul class="navbar-nav">
                                     <li class="nav-item"><a class="nav-link active" aria-current="page"href="index.html">Recipes</a></li>
@@ -30,8 +33,10 @@
                             </div>
                     </dialog>
 
+                        <div class="d-flex gap-4">
                     <button type="button" id="theme-toggle" class="btn-outline theme-secondary" aria-pressed="false">Dark mode</button>
-                    <span class="badge theme-primary">Saved:<span id="saved-count">0</span>
+                    <span class="badge theme-primary ">Saved:<span id="saved-count">0</span>
+                        </div>
                 </span>
                 </div>
             </nav>
