@@ -46,16 +46,16 @@
     <div class="carousel-inner rounded-4">
 <!--slide one-->
             <div class="carousel-item active slide-one">
-                <div class="p-4 text center">
+                <div class="p-4 text center d-flex flex-column justify-content-center align-items-center">
                     <h2>Cattoro Catalogue: Find Cooking and Baking Recipes</h2>
-                    <p>Discover delicious recipes and more! Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar </p>
+                    <p class="text-center">Discover delicious recipes and more! Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar </p>
                 </div>
             </div>
 <!--slide two-->
         <div class="carousel-item slide-two">
-            <div class="p-4 text-align center">
+            <div class="p-4 text center d-flex flex-column justify-content-center align-items-center">
                 <h2>Join our Community Today!</h2>
-                <p>Disover Cattoro Catalogue memberships to gain access to member-only content and exclusive recipes, videos, deals and tips! Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar </p>
+                <p class="text-center">Disover Cattoro Catalogue memberships to gain access to member-only content and exclusive recipes, videos, deals and tips! Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar </p>
             </div>
         </div>
 <!--slide three-->
@@ -83,5 +83,27 @@
       <button type="button" data-bs-target="#carouselhero" data-bs-slide-to="2" aria-label="Slide 3"></button>
     </div>
 </div>
+<!--recipe cards section header-->
+<div class="container my-5">
+      <h2 class="text-center mb-4">Cattoro Catalogue, A place for all your recipes. </h2>
+      <p class="text-center">Find your favourite recipes and save them to your favourites. Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor.</p>
+<!--saved button-->
+<p id="count" role="status" aria-live="polite"></p>
+    <p>Saved: <span id="savedCount">0</span></p>
+<!--recipe cards section-->
+<div class="row g-4">
+      <div class="col-12 md:col-6 lg:col-4">
+        <div class="card h-100">
+      <div class="card-body d-flex flex-column align-items-right">
+        <img src="images/brownie.JPG" class="card-img w-100" alt="Unbake Brownie Batter">
+        <h5 class="mt-2 mb-0">Brownie Recipe</h5>
+        <p class="card-text fg-2">A delicious chocolate brownie recipe that's sure to satisfy your sweet tooth.</p>
+<!--dialog-->
+    <div class="dialogbutton d-flex flex-column align-items-center">
+        <button type="button d-flex flex-column align-items-center" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#browniedialog">More Details</button>
+    </div>
+
+
+        
 
     </body>
