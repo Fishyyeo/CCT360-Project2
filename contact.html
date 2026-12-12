@@ -7,6 +7,7 @@
         <link rel="stylesheet" href="css/bootstrap.min.css">
         <link rel="stylesheet" href="css/style.css">
         <script type="module" src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/script.js" defer></script>
     </head>
     <header>
         <nav class="navbar md:navbar-expand bg-light" aria-label="Main/Home page navigation">
@@ -36,10 +37,11 @@
                         </div>
                 </span>
                 </div>
-
+        </nav>
+    </header>
+<body>
 <form style="max-width: 900px" class="mx-auto">
-
-<!-- First name field -->
+    <!-- First name field -->
 <div class="container mt-3">
       <div class="row g-4">
         <div class="md:col-6">
@@ -47,9 +49,10 @@
             <label for="fieldTextfirst" class="form-label">First Name</label>
             <input type="text" class="form-control" id="fieldTextfirst" placeholder="John">
         <div class="form-text"></div>
+            </div>
         </div>
-    </div>
-    <!-- Last name field -->
+
+<!-- Last name field -->
      <div class="md:col-6">
         <div class="form-field">
             <label for="fieldTextlast" class="form-label">Last Name</label>
@@ -57,7 +60,7 @@
             <div class="form-text">Ring Ring Ring</div>
         </div>
     </div>
-    <!-- Email field -->
+<!-- Email field -->
      <div class="md:col-6">
         <div class="form-field">
             <label for="Form-email" class="form-label">Email address</label>
@@ -65,7 +68,7 @@
             <div class="form-text">ex. @gmail.com, @yahoo.com, @hotmail.com, etc.</div>
         </div>
     </div>
-    <!--inquiry topic field -->
+<!--inquiry topic field -->
     <div class="md:col-6">
         <div class="form-field">
             <label for="FormTOI" class="form-label">Topic of Inquiry</label>
@@ -79,14 +82,17 @@
             </select>
         </div>
     </div>
-    <!--inquiry message field -->
+<!--inquiry message field w/ character counter -->
     <div class="md:col-12">
         <div class="form-field">
             <label for="Forminqtext" class="form-label">Inquiry Message</label>
-            <textarea class="form-control" id="Forminqtext" rows="4">Input Text</textarea>
+            <textarea class="form-control" id="Forminqtext" rows="4" maxlength="500">Input Text</textarea>
+             <div class="form-text">Character count: 
+                <span id="charCount">0</span> /500
+            </div>
         </div>
     </div>
-    <!--consent button field-->
+<!--consent button field-->
     <div class="form-field">
         <input type="checkbox" id="checkDescription" class="check" />
             <div class="form-field-content">
@@ -94,6 +100,11 @@
                 <small class="form-text">By checking the box, I consent to the privacy policy, terms and conditions, I agree to allow Cattoro Catalogue to collect my information and contact me.</small>
             </div>
     </div>
-        </nav>
-    </body>
+<!--submit button field-->
+    <button class="btn-solid theme-primary mt-5">Submit</button>
+    </div>
+</div>
+</form>
+</body>
+
 </html>
