@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="light">
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -33,7 +33,7 @@
                             </div>
                     </dialog>
 
-                        <div class="d-flex gap-4">
+                        <div class="d-flex gap-4 align-items-center">
                     <button type="button" id="theme-toggle" class="btn-outline theme-secondary" aria-pressed="false">Dark mode</button>
                     <span class="badge theme-primary ">Saved:<span id="saved-count">0</span>
                         </div>
@@ -85,24 +85,25 @@
 </div>
 <!--recipe cards section header-->
 <div class="container my-5">
-      <h2 class="text-center mb-4">Cattoro Catalogue, A place for all your recipes. </h2>
+      <h2 class="text-center mb-4 pt-7">Cattoro Catalogue, A place for all your recipes. </h2>
       <p class="text-center">Find your favourite recipes and save them to your favourites. Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor.</p>
-<!--saved button-->
-<p id="count" role="status" aria-live="polite"></p>
-    <p>Saved: <span id="savedCount">0</span></p>
 <!--recipe cards section-->
-<div class="row g-4">
+<div class="row g-4" id="cards">
       <div class="col-12 md:col-6 lg:col-4">
         <div class="card h-100">
       <div class="card-body d-flex flex-column align-items-right">
         <img src="images/brownie.JPG" class="card-img w-100" alt="Unbake Brownie Batter">
         <h5 class="mt-2 mb-0">Brownie Recipe</h5>
         <p class="card-text fg-2">A delicious chocolate brownie recipe that's sure to satisfy your sweet tooth.</p>
+<!--saved button-->
+<div class="savedbutton d-flex flex-column align-items-center">
+    <button type="button" id="savedBtn" class="btn-solid theme-primary" aria-controls="saved-count" aria-expanded="false">Save</button>
+</div>
 <!--dialog details-->
     <div class="dialogbutton d-flex flex-column align-items-center">
         <button type="button d-flex flex-column align-items-center" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#browniedialog">More Details</button>
     </div>
-    
+
 
 
         
