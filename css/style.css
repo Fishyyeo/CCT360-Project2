@@ -12,3 +12,34 @@
 h1, h2, h3, h4, h5, h6{
     color: ##704312!important;
 }
+footer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffa8a8;
+    align-items: center;
+    padding: 40px;
+    margin-top: 20px;
+}
+.foot {
+    color: #704312;
+}
+.social-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.social-links a {
+    text-decoration: none;
+    color: #704312;
+}
+@media (min-width: 768px) {
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .social-links {
+        flex-direction: row;
+        gap: 10px;
+    }
+}
