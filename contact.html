@@ -49,7 +49,6 @@
         <div class="form-text"></div>
         </div>
     </div>
-
     <!-- Last name field -->
      <div class="md:col-6">
         <div class="form-field">
@@ -58,7 +57,43 @@
             <div class="form-text">Ring Ring Ring</div>
         </div>
     </div>
-
+    <!-- Email field -->
+     <div class="md:col-6">
+        <div class="form-field">
+            <label for="Form-email" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="Form-email" placeholder="name@example.com">
+            <div class="form-text">ex. @gmail.com, @yahoo.com, @hotmail.com, etc.</div>
+        </div>
+    </div>
+    <!--inquiry topic field -->
+    <div class="md:col-6">
+        <div class="form-field">
+            <label for="FormTOI" class="form-label">Topic of Inquiry</label>
+            <select class="form-control" id="FormTOI">
+                <option>Choose one</option>
+                    <option value="1">Recipe Request</option>
+                    <option value="2">Cook Book Order</option>
+                    <option value="3">My account/Membership Support</option>
+                    <option value="4">Feedback</option>
+                    <option value="5">Other</option>
+            </select>
+        </div>
+    </div>
+    <!--inquiry message field -->
+    <div class="md:col-12">
+        <div class="form-field">
+            <label for="Forminqtext" class="form-label">Inquiry Message</label>
+            <textarea class="form-control" id="Forminqtext" rows="4">Input Text</textarea>
+        </div>
+    </div>
+    <!--consent button field-->
+    <div class="form-field">
+        <input type="checkbox" id="checkDescription" class="check" />
+            <div class="form-field-content">
+                <label for="checkdescription">Consent check box</label>
+                <small class="form-text">By checking the box, I consent to the privacy policy, terms and conditions, I agree to allow Cattoro Catalogue to collect my information and contact me.</small>
+            </div>
+    </div>
         </nav>
     </body>
 </html>
