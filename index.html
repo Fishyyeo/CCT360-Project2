@@ -34,8 +34,8 @@
                     </dialog>
 
                         <div class="d-flex gap-4 align-items-center">
-                    <button type="button" id="theme-toggle" class="btn-outline theme-secondary" aria-pressed="false">Dark mode</button>
-                    <span class="badge theme-primary ">Saved:<span id="saved-count">0</span>
+                            <button type="button" id="theme-toggle" class="btn-outline theme-secondary" aria-pressed="false">Dark mode</button>
+                            <span class="badge theme-primary ">Saved:<span id="saved-count">0</span>
                         </div>
                 </span>
                 </div>
@@ -71,9 +71,10 @@
         <span class="carousel-icon-prev" aria-hidden="true"></span>
           <span class="visually-hidden">Previous</span>
       </button>
-      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselhero" data-bs-slide="next">
-        <span class="carousel-icon-next" aria-hidden="true"></span>
-          <span class="visually-hidden">Next</span>
+
+        <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselhero" data-bs-slide="next">
+            <span class="carousel-icon-next" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
       </button>
     </div>
   </div>
@@ -89,169 +90,33 @@
       <h2 class="text-center mb-4 pt-7">Cattoro Catalogue, A place for all your recipes. </h2>
       <p class="text-center">Find your favourite recipes and save them to your favourites. Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor.</p>
 <!--recipe cards section-->
-<div class="row g-4" id="cards">
-      <div class="col-12 md:col-6 lg:col-4">
-        <div class="card h-100">
-            <div class="card-body d-flex flex-column align-items-right">
-            <img src="images/brownie.JPG" class="card-img w-100" alt="Unbake Brownie Batter">
-            <h5 class="mt-2 mb-0">Brownie Recipe</h5>
-            <p class="card-text fg-2">A delicious chocolate brownie recipe that's sure to satisfy your sweet tooth.</p>
-            </div>
-<!--buttons? please work...-->
-<div class="d-flex gap-2 justify-content-center pb-8">
-<!--detail dialog button-->
-        <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#browniedialog">More Details</button>
-<!--saved button-->
-    <button type="button" class="btn-outline theme-secondary saved-btn" aria-controls="saved-count" aria-expanded="false">Save</button>
-    </div>
-      </div>
-    </div>
+<div class="row" id="recipe-card"></div>
 <!--recipe cards 2-->
-      <div class="col-12 md:col-6 lg:col-4">
-        <div class="card h-100">
-            <div class="card-body d-flex flex-column align-items-right">
-            <img src="images/udon.jpeg" class="card-img w-100" alt="Beef slice Udon">
-            <h5 class="mt-2 mb-0">Udon recipe</h5>
-            <p class="card-text fg-2">Yummy Bowl of Udon</p>
-            </div>
-<!--button-->
-<div class="d-flex gap-2 justify-content-center pb-8">
-<!--detail dialog button-->
-        <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#browniedialog">More Details</button>
-<!--saved button-->
-    <button type="button" class="btn-outline theme-secondary saved-btn" aria-controls="saved-count" aria-expanded="false">Save</button>
-    </div>
-      </div>
- </div>
+<div class="row" id="recipe-card"></div>
 <!--recipe cards 3-->
-      <div class="col-12 md:col-6 lg:col-4">
-        <div class="card h-100">
-            <div class="card-body d-flex flex-column align-items-right">
-            <img src="images/chicken.JPG" class="card-img w-100" alt="Chicken Rice">
-            <h5 class="mt-2 mb-0">Chicken Rice recipe</h5>
-            <p class="card-text fg-2">Yummy Bowl of Chicken Rice</p>
-            </div>
-<!--button-->
-<div class="d-flex gap-2 justify-content-center pb-8">
-<!--detail dialog button-->
-        <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#browniedialog">More Details</button>
-<!--saved button-->
-    <button type="button" class="btn-outline theme-secondary saved-btn" aria-controls="saved-count" aria-expanded="false">Save</button>
-    </div>
-      </div>
- </div>
+<div class="row" id="recipe-card"></div>
 <!--recipe cards 4-->
-      <div class="col-12 md:col-6 lg:col-4">
-        <div class="card h-100">
-            <div class="card-body d-flex flex-column align-items-right">
-            <img src="images/cookie.jpeg" class="card-img w-100" alt="Cookies!">
-            <h5 class="mt-2 mb-0">Chocolate Cookie recipe</h5>
-            <p class="card-text fg-2">Yummy plate of cookies</p>
-            </div>
-<!--button-->
-<div class="d-flex gap-2 justify-content-center pb-8">
-<!--detail dialog button-->
-        <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#browniedialog">More Details</button>
-<!--saved button-->
-    <button type="button" class="btn-outline theme-secondary saved-btn" aria-controls="saved-count" aria-expanded="false">Save</button>
-    </div>
-      </div>
- </div>
+<div class="row" id="recipe-card"></div>
 <!--recipe cards 5-->
-      <div class="col-12 md:col-6 lg:col-4">
-        <div class="card h-100">
-            <div class="card-body d-flex flex-column align-items-right">
-            <img src="images/sandwhich.jpeg" class="card-img w-100" alt="Steak Sandwhich">
-            <h5 class="mt-2 mb-0">Steak Sandwhich recipe</h5>
-            <p class="card-text fg-2">Yummy Steak Sando!</p>
-            </div>
-<!--button-->
-<div class="d-flex gap-2 justify-content-center pb-8">
-<!--detail dialog button-->
-        <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#browniedialog">More Details</button>
-<!--saved button-->
-    <button type="button" class="btn-outline theme-secondary saved-btn" aria-controls="saved-count" aria-expanded="false">Save</button>
-    </div>
-      </div>
- </div>
+<div class="row" id="recipe-card"></div>
  <!--recipe cards 6-->
-      <div class="col-12 md:col-6 lg:col-4">
-        <div class="card h-100">
-            <div class="card-body d-flex flex-column align-items-right">
-            <img src="images/sushibake.jpeg" class="card-img w-100" alt="Salmon Sushi Bake!">
-            <h5 class="mt-2 mb-0">Salmon and Crab Sushi Bake recipe</h5>
-            <p class="card-text fg-2">Yummy bowl of sushi bake</p>
-            </div>
-<!--button-->
-<div class="d-flex gap-2 justify-content-center pb-8">
-<!--detail dialog button-->
-        <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#browniedialog">More Details</button>
-<!--saved button-->
-    <button type="button" class="btn-outline theme-secondary saved-btn" aria-controls="saved-count" aria-expanded="false">Save</button>
-    </div>
-      </div>
-    </div>
+<div class="row" id="recipe-card"></div>
  <!--recipe cards 7-->
-      <div class="col-12 md:col-6 lg:col-4">
-        <div class="card h-100">
-            <div class="card-body d-flex flex-column align-items-right">
-            <img src="images/salad.jpeg" class="card-img w-100" alt="Chicken Salad!">
-            <h5 class="mt-2 mb-0">Chicken Ceasar Salad recipe</h5>
-            <p class="card-text fg-2">Yummy bowl Chicken Ceasar Salad</p>
-            </div>
-<!--button-->
-<div class="d-flex gap-2 justify-content-center pb-8">
-<!--detail dialog button-->
-        <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#browniedialog">More Details</button>
-<!--saved button-->
-    <button type="button" class="btn-outline theme-secondary saved-btn" aria-controls="saved-count" aria-expanded="false">Save</button>
-    </div>
-      </div>
-</div>
+<div class="row" id="recipe-card"></div>
  <!--recipe cards 8-->
-    <div class="col-12 md:col-6 lg:col-4">
-        <div class="card h-100">
-            <div class="card-body d-flex flex-column align-items-right">
-            <img src="images/egg.jpeg" class="card-img w-100" alt="Egg and Rice Cakes (Tteokbokki)">
-            <h5 class="mt-2 mb-0">Tteokbokki recipe</h5>
-            <p class="card-text fg-2">Yummy bowl of Tteokbokki</p>
-            </div>
-<!--button-->
-<div class="d-flex gap-2 justify-content-center pb-8">
-<!--detail dialog button-->
-        <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#browniedialog">More Details</button>
-<!--saved button-->
-    <button type="button" class="btn-outline theme-secondary saved-btn" aria-controls="saved-count" aria-expanded="false">Save</button>
-    </div>
-      </div>
-    </div>
+<div class="row" id="recipe-card"></div>
 <!--recipe cards 9-->
-      <div class="col-12 md:col-6 lg:col-4">
-        <div class="card h-100">
-            <div class="card-body d-flex flex-column align-items-right">
-            <img src="images/pho.jpeg" class="card-img w-100" alt="Beef Pho">
-            <h5 class="mt-2 mb-0">Beef Pho recipe</h5>
-            <p class="card-text fg-2">Yummy Bowl of Pho!</p>
-            </div>
-<!--button-->
-<div class="d-flex gap-2 justify-content-center pb-8">
-<!--detail dialog button-->
-        <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#browniedialog">More Details</button>
-<!--saved button-->
-    <button type="button" class="btn-outline theme-secondary saved-btn" aria-controls="saved-count" aria-expanded="false">Save</button>
-    </div>
-      </div>
- </div>
- </div>
+<div class="row" id="recipe-card"></div>
+</div>
 </main>
- <footer>
-            <div class="foot">
-            <p>&copy; 2026 Cattoro Catalogue. All rights reserved.</p>
-            </div>
-            <div class="social-links">
-                <a href="#">@CattoroCatalogue</a> 
-                <a href="#">Cattorocatalogue@company.com</a>
-            </div>
+<footer>
+    <div class="foot">
+        <p>&copy; 2026 Cattoro Catalogue. All rights reserved.</p>
+    </div>
+        <div class="social-links">
+            <a href="#">@CattoroCatalogue</a> 
+            <a href="#">Cattorocatalogue@company.com</a>
+        </div>
 </footer>
     </body>
 </html>
