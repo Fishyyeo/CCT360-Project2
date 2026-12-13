@@ -36,18 +36,24 @@ container.innerHTML = recipes.map(recipe => `
     </div>
 `).join("");
 
-// save buttons
-const saveButtons = document.querySelectorAll(".saved-btn");
-saveButtons.forEach((button) => {
-    button.addEventListener("click", () => {
+// save buttons + count
+let savedCount = 0;
+    const saveButtons = document.querySelectorAll(".saved-btn");
+    const savedDisplay = document.getElementById("saved-count");
+
+    saveButtons.forEach((button) => {
+            button.addEventListener("click", () => {
         const isSaved = button.getAttribute("aria-expanded") === "true";
         if (isSaved) {
+            savedCount--;
             button.setAttribute("aria-expanded", "false");
             button.textContent = "Save";
         } else {
+            savedCount++;
             button.setAttribute("aria-expanded", "true");
             button.textContent = "Saved";
         }
+        savedDisplay.textContent = savedCount;
     });
 });
 
